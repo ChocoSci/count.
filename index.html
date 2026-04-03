@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parrot Count | Análisis de Texto Premium</title>
+    <meta name="description" content="Contador de palabras y letras con estética Parrot OS.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    <div class="circuit-decoration"></div>
+
+    <main class="container">
+        <header class="header">
+            <h1 id="main-title" class="glitch-text">PARROT<span>COUNT</span></h1>
+            <p class="subtitle">SISTEMA DE ANÁLISIS DE TEXTO v1.0</p>
+        </header>
+
+        <section class="input-section">
+            <div class="glass-card">
+                <textarea 
+                    id="text-input" 
+                    placeholder="Introduce el texto o la contraseña aquí..."
+                    spellcheck="false"
+                ></textarea>
+                <div class="textarea-glow"></div>
+            </div>
+        </section>
+
+        <section class="counter-section">
+            <div class="counter-card" id="card-letters">
+                <span class="counter-label">LETRAS DETECTADAS</span>
+                <span id="letter-count" class="counter-value">0</span>
+                <div class="progress-bar"><div id="letter-progress" class="progress-fill"></div></div>
+            </div>
+            
+            <div class="counter-card" id="card-words">
+                <span class="counter-label">PALABRAS DETECTADAS</span>
+                <span id="word-count" class="counter-value">0</span>
+                <div class="progress-bar"><div id="word-progress" class="progress-fill"></div></div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="system-status">
+                <span class="dot"></span>
+                <span>SYSTEM ONLINE // ENCRYPTED SESSION</span>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
